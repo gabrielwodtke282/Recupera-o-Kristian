@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root{
+    --cor-fundo-secao1: #FBF9F8;
+    --cor-fundo-secao2: #F5F3F3;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#container_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 72px;
+    padding-top: 34px;
+    width: 100%;
+}
+
+#img_logo {
+    padding-left: 24px;
+    flex:1;
+}
+
+#img_hamburguer{
+    width: auto;
+   padding-left: 24px;
+    margin-left: auto;
+}
+
+#secao1{
+    background-color: var(--cor-fundo-secao1);
+}
+
+#img_principal_secao1{
+    padding-top: 80px;
+}
+
+#animais_secao1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#img_principal_secao{
+    width: auto;
+}
+
+#texto_h1_principal{
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    width: auto;
+    
+}
+
+#texto_h1_principal h1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 57px;  
+    letter-spacing: -0.96px;
+    text-align: center;
+}
+
+#texto_h1_principal p{
+
+    font-family: "Newsreader", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 32px;     
+}
+
+.botao{
+    width: 304px;
+    height: 48px;
+    border-radius: 9999px;
+    font-family: "Plus Jakarta Sans", sans-serif;   
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;  
+}
+
+#botoes_sec1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 40px;
+    gap:16px;
+    padding-bottom: 80px;
+}
+
+#agendar_consulta{
+    color: #016464;
+    background-color: var(--cor-fundo-secao1);
+}
+
+#saber_mais{
+    color: var(--cor-fundo-secao1);
+    background-color: #016464;
+}
+
+/* começo do código da seção 2*/
+
+#secao2{
+    background-color: var(--cor-fundo-secao2);
+}
+
+#texto_sec2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 79px;
+}
+
+#texto_sec2 h2{
+    font-family: "Plus Jakarta Sans", sans-serif;   
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 46px;  
+    letter-spacing: -0.36px;
+}
+
+#texto_sec2 p{
+    font-family: "Newsreader", sans-serif; 
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;  
+    padding-top: 15px;
+    padding-bottom: 48px;
+    text-align: center;
+}
+
+.card{
+    width: 342px;
+    height: 358px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    border-radius: 1px;
+}
+
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.card img{
+    padding-top: 33px;
+    padding-bottom: 11px;
+}
+
+.card h3{
+    font-family: "Plus Jakarta Sans", sans-serif; 
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 33px;  
+}
+
+.card p{
+    font-family: "Newsreader", sans-serif; 
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px; 
+    text-align: center;  
+}
+
+#div_detalhes{
+    padding-top: 31px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+#div_detalhes img{
+    padding-bottom: 20px;
+}
+
+
+

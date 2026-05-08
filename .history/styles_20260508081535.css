@@ -1,0 +1,35 @@
+:root{
+    --cor-fundo-secao1: #FBF9F8;
+    --cor-fundo-secao2: #F5F3F3;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 34px;
+    height: 80px;
+
+}
+
+#img_logo {
+    margin-left: 24px;
+    margin-right: 70px;
+}
+
+#img_hamburguer{
+    margin-bottom: 10px;
+}
+
+#secao1{
+    background-color: var(--cor-fundo-secao1);
+}
+
+#img
